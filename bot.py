@@ -6,7 +6,7 @@ from aiogram.dispatcher import FSMContext
 from aiogram.dispatcher.filters.state import State, StatesGroup
 from aiogram.utils import executor
 
-TOKEN = "8819057191:AAFg3TVkbQtzCBADUVsZp7hxrmCP2eOVKLc"
+TOKEN = "8819057191:AAFC6ZJRG9-zPXO_C-5wHHtUifbEVpsnTG8"
 
 bot = Bot(token=TOKEN)
 storage = MemoryStorage()
